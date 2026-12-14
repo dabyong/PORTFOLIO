@@ -674,3 +674,7 @@ to { transform: translateX(-50%); }
   .published-tool-facts strong { font-size: 15px; }
   .published-tool-toolbar { padding: 12px 16px; }
 }
+
+
+/* Keep the hero visible below the sticky navigation when Home is selected. */
+#home { scroll-margin-top: var(--header-h); }
